@@ -1,0 +1,4 @@
+# Data file is large / licensed separately — download the latest from Zenodo (search "ESPENI dataset")
+espeni_raw.csv
+*.csv
+__pycache__/
